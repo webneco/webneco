@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/webneco/webneco/main/typing.svg?v=4" width="100%" alt="Founder @ WebNeco Infotech · Building CareFlow CMS · 50 builds, one brick at a time" />
+<img src="https://raw.githubusercontent.com/webneco/webneco/main/typing.svg?v=5" width="100%" alt="Founder @ WebNeco Infotech · Building CareFlow CMS · 75 repositories, one brick at a time" />
 
 <br/><br/>
 
@@ -22,14 +22,14 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/webneco/webneco/main/manifest.svg?v=4" width="100%" alt="Set 2026 — parts inventory" />
+<img src="https://raw.githubusercontent.com/webneco/webneco/main/manifest.svg?v=5" width="100%" alt="Set 2026 — parts inventory" />
 
 </div>
 
 ```javascript
 // ╔══════════════════════════════════════════════════════════════╗
 // ║  SET 2026 — "THE FOUNDER"                                    ║
-// ║  1 minifigure · 50 builds · 6 years · some assembly required ║
+// ║  1 minifigure · 75 repositories · 6 years · some assembly   ║
 // ╚══════════════════════════════════════════════════════════════╝
 
 const set = {
@@ -115,11 +115,11 @@ Everything downstream is fire-and-forget, so a slow WhatsApp API never blocks th
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/webneco/webneco/main/work.svg?v=4" width="100%" alt="What I've built, by domain" />
+<img src="https://raw.githubusercontent.com/webneco/webneco/main/work.svg?v=5" width="100%" alt="What I've built, by domain" />
 
 </div>
 
-**50 repositories**, six years, mostly TypeScript. Grouped by what they actually do:
+**75 repositories**, including **16 public** as of **5 Dec 2026**. TypeScript is the most common primary language. The work spans nine domains.
 
 - 🤖 **AI & agents** — RAG pipelines, MCP servers, voice agents, guardrails, agent paywalls
 - 🧰 **SaaS & CRM** — billing and invoicing, tutoring platforms, gig marketplaces, scoring apps
@@ -131,7 +131,7 @@ Everything downstream is fire-and-forget, so a slow WhatsApp API never blocks th
 - ⚙️ **Automation** — bidding bots, outreach, WhatsApp tooling
 - 🌾 **Bharat & sport** — vernacular mandi price alerts for farmers, sports platforms
 
-Most of these are private client and product work. The public ones live [here](https://github.com/webneco?tab=repositories) — including **[agentpaywall-sdk](https://github.com/webneco/agentpaywall-sdk)**, a TypeScript SDK for metering and charging AI agents.
+Most of these are private client and product work. Browse the [public repositories](https://github.com/webneco?tab=repositories).
 
 <img src="https://raw.githubusercontent.com/webneco/webneco/main/divider.svg?v=4" width="100%" alt="" />
 
@@ -166,7 +166,16 @@ Most of these are private client and product work. The public ones live [here](h
 | [🏥 CareFlow CMS](https://careflowcms.tech) | Multi-tenant clinic OS · WhatsApp-native · installable PWA | Next.js · Prisma · PostgreSQL · WhatsApp Cloud API | 🟢 **Live** |
 | [🚀 Nirmaanly](https://nirmaanly.com) | AI no-code builder · Hindi-first · UPI-native · DPDP | React · Supabase · Razorpay · Claude | 🟢 **Live** |
 | [🏢 WebNeco](https://webneco.com) | SaaS & AI automation agency · 40+ products · 30+ clients | MERN · AI · SEO | 🟢 **Active** |
-| [🔌 agentpaywall-sdk](https://github.com/webneco/agentpaywall-sdk) | Metering + payments SDK for AI agents | TypeScript | 🟡 **Building** |
+
+### Public projects
+
+| Project | What it does |
+|:--------|:-------------|
+| [AgentPaywall SDK](https://github.com/webneco/agentpaywall-sdk) | TypeScript middleware for pay-per-request Node.js APIs using HTTP 402 and USDC on Solana |
+| [Bifrost Session Guard](https://github.com/webneco/bifrost-session-guard) | Go plugin that detects looping AI agent sessions and can stop them individually |
+| [Briefly](https://github.com/webneco/briefly) | Pre-meeting research agent that checks each claim against its cited source |
+| [NagarSetu](https://github.com/webneco/nagarsetu) | Open-weight model and agent skill for routing Chandigarh civic complaints to the responsible department |
+| [Invoice Master Roll](https://github.com/webneco/invoice-master-roll) | Office billing app for vendors, materials, labour rates, and print-ready records |
 
 <img src="https://raw.githubusercontent.com/webneco/webneco/main/divider.svg?v=4" width="100%" alt="" />
 
@@ -191,18 +200,18 @@ Most of these are private client and product work. The public ones live [here](h
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/webneco/webneco/main/buildlog.svg?v=4" width="100%" alt="What the 50 repositories are made of" />
+<img src="https://raw.githubusercontent.com/webneco/webneco/main/buildlog.svg?v=5" width="100%" alt="Primary languages across 75 repositories, led by TypeScript (36)" />
 
 <br/>
 
 [![Followers](https://img.shields.io/github/followers/webneco?style=for-the-badge&label=FOLLOWERS&labelColor=0A1420&color=D01012)](https://github.com/webneco?tab=followers)
 [![Stars](https://img.shields.io/github/stars/webneco?style=for-the-badge&label=STARS&labelColor=0A1420&color=F2CD37)](https://github.com/webneco?tab=repositories)
-[![Repos](https://img.shields.io/badge/PUBLIC_REPOS-6-2E9E4F?style=for-the-badge&labelColor=0A1420)](https://github.com/webneco?tab=repositories)
-[![Builds](https://img.shields.io/badge/TOTAL_BUILDS-50-0D69AB?style=for-the-badge&labelColor=0A1420)](https://github.com/webneco)
+[![Repos](https://img.shields.io/badge/PUBLIC_REPOS-16-2E9E4F?style=for-the-badge&labelColor=0A1420)](https://github.com/webneco?tab=repositories)
+[![Total repositories](https://img.shields.io/badge/TOTAL_REPOS-75-0D69AB?style=for-the-badge&labelColor=0A1420)](https://github.com/webneco)
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/webneco/webneco/main/timeline.svg?v=4" width="100%" alt="Build timeline — one brick per build started" />
+<img src="https://raw.githubusercontent.com/webneco/webneco/main/timeline.svg?v=5" width="100%" alt="56 repositories created from December 2025 through November 2026" />
 
 </div>
 
