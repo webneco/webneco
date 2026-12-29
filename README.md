@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/webneco/webneco/main/typing.svg?v=5" width="100%" alt="Founder @ WebNeco Infotech · Building CareFlow CMS · 75 repositories, one brick at a time" />
+<img src="https://raw.githubusercontent.com/webneco/webneco/main/typing.svg?v=6" width="100%" alt="Founder @ WebNeco Infotech · Building CareFlow CMS · 87 repositories, one brick at a time" />
 
 <br/><br/>
 
@@ -22,14 +22,14 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/webneco/webneco/main/manifest.svg?v=5" width="100%" alt="Set 2026 — parts inventory" />
+<img src="https://raw.githubusercontent.com/webneco/webneco/main/manifest.svg?v=6" width="100%" alt="Set 2026 — parts inventory" />
 
 </div>
 
 ```javascript
 // ╔══════════════════════════════════════════════════════════════╗
 // ║  SET 2026 — "THE FOUNDER"                                    ║
-// ║  1 minifigure · 75 repositories · 6 years · some assembly   ║
+// ║  1 minifigure · 87 repositories · 6 years · some assembly   ║
 // ╚══════════════════════════════════════════════════════════════╝
 
 const set = {
@@ -119,7 +119,7 @@ Everything downstream is fire-and-forget, so a slow WhatsApp API never blocks th
 
 </div>
 
-**75 repositories**, including **16 public** as of **5 Dec 2026**. TypeScript is the most common primary language. The work spans nine domains.
+**87 repositories**, including **22 public** as of **29 Dec 2026**. TypeScript is the most common primary language. The work spans nine domains.
 
 - 🤖 **AI & agents** — RAG pipelines, MCP servers, voice agents, guardrails, agent paywalls
 - 🧰 **SaaS & CRM** — billing and invoicing, tutoring platforms, gig marketplaces, scoring apps
@@ -132,6 +132,15 @@ Everything downstream is fire-and-forget, so a slow WhatsApp API never blocks th
 - 🌾 **Bharat & sport** — vernacular mandi price alerts for farmers, sports platforms
 
 Most of these are private client and product work. Browse the [public repositories](https://github.com/webneco?tab=repositories).
+
+### Fresh bricks, December 2026
+
+- **[AdRekha](https://github.com/webneco/adrekha)**: a small open-weight model that screens Indian health and wellness ads before they are published
+- **[NakshaBench](https://github.com/webneco/nakshabench)**: fictional village maps that test how well multimodal models read a map
+- **[Shutter](https://github.com/webneco/shutter)**: answer one doubtful customer by voice, get today's shop video
+- **[Nirmaanly API examples](https://github.com/webneco/nirmaanly-examples)**: generate a React website from Node.js or Python
+- **[Onboarding Case Reviewer](https://github.com/webneco/multi-agent-onboarding-case-reviewer)**: typed agents, a supervisor and a hash-chained audit trail
+- **[Handover Bot](https://github.com/webneco/handover-bot)**: a Grok Bot that turns another bot's long chat into a short handover note
 
 <img src="https://raw.githubusercontent.com/webneco/webneco/main/divider.svg?v=4" width="100%" alt="" />
 
@@ -200,18 +209,18 @@ Most of these are private client and product work. Browse the [public repositori
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/webneco/webneco/main/buildlog.svg?v=5" width="100%" alt="Primary languages across 75 repositories, led by TypeScript (36)" />
+<img src="https://raw.githubusercontent.com/webneco/webneco/main/buildlog.svg?v=6" width="100%" alt="Primary languages across 87 repositories, led by TypeScript (39)" />
 
 <br/>
 
 [![Followers](https://img.shields.io/github/followers/webneco?style=for-the-badge&label=FOLLOWERS&labelColor=0A1420&color=D01012)](https://github.com/webneco?tab=followers)
 [![Stars](https://img.shields.io/github/stars/webneco?style=for-the-badge&label=STARS&labelColor=0A1420&color=F2CD37)](https://github.com/webneco?tab=repositories)
-[![Repos](https://img.shields.io/badge/PUBLIC_REPOS-16-2E9E4F?style=for-the-badge&labelColor=0A1420)](https://github.com/webneco?tab=repositories)
-[![Total repositories](https://img.shields.io/badge/TOTAL_REPOS-75-0D69AB?style=for-the-badge&labelColor=0A1420)](https://github.com/webneco)
+[![Repos](https://img.shields.io/badge/PUBLIC_REPOS-22-2E9E4F?style=for-the-badge&labelColor=0A1420)](https://github.com/webneco?tab=repositories)
+[![Total repositories](https://img.shields.io/badge/TOTAL_REPOS-87-0D69AB?style=for-the-badge&labelColor=0A1420)](https://github.com/webneco)
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/webneco/webneco/main/timeline.svg?v=5" width="100%" alt="56 repositories created from December 2025 through November 2026" />
+<img src="https://raw.githubusercontent.com/webneco/webneco/main/timeline.svg?v=6" width="100%" alt="65 repositories created from January 2026 through December 2026" />
 
 </div>
 
